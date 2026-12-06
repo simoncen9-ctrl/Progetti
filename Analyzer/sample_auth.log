@@ -1,0 +1,6 @@
+Dec  6 10:01:12 lab-vm sshd[1021]: Failed password for root from 203.0.113.45 port 51234 ssh2
+Dec  6 10:01:15 lab-vm sshd[1022]: Failed password for root from 203.0.113.45 port 51236 ssh2
+Dec  6 10:01:18 lab-vm sshd[1023]: Failed password for admin from 203.0.113.45 port 51301 ssh2
+Dec  6 10:01:20 lab-vm sshd[1024]: Failed password for root from 203.0.113.45 port 51310 ssh2
+Dec  6 10:01:25 lab-vm sshd[1026]: Failed password for test from 198.51.100.77 port 51400 ssh2
+Dec  6 10:02:05 lab-vm sshd[1050]: Accepted password for studente from 198.51.100.10 port 54002 ssh2
