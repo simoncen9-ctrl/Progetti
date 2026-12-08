@@ -1,0 +1,13 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments & editor
+.venv/
+venv/
+.vscode/
+
+# Output dei report di audit
+reports/
+*.txt.tmp
